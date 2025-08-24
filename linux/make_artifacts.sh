@@ -15,6 +15,7 @@ case "$MACHINE" in
   i686)    ARCHITECTURE=i386;;
   i386)    ARCHITECTURE=i386;;
   aarch64) ARCHITECTURE=arm64;;
+  s390x) ARCHITECTURE=s390x;;
   armv6l | armv7l) ARCHITECTURE=armhf;;
   riscv64) ARCHITECTURE=riscv64;;
   *)       ARCHITECTURE=unknown;;
